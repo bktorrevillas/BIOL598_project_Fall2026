@@ -11,11 +11,11 @@ Keywords file: one sample ID per line. Blank lines and lines starting
 with '#' are ignored.
 """
 
-import argparse
-import re
-import shutil
-import sys
-from pathlib import Path
+import argparse         # Enables arguments to be entered from the command line when invoking the script
+import re               # A module for handling special characters more like regular expressions, mostly needed for the other script for handling consensus but I eventall plan to wrap all these tools into one pipeline. 
+import shutil           # Module for copying files once found
+import sys              # Module enables script to make and alter directories
+from pathlib import Path # Creates a new object class "Path" sothat operations like join, read/write and copy files can be done on the object.
 
 # Matches the read number (1 or 2) as a token, e.g. "_R1_001", "_1.", ".R2."
 # The lookarounds stop it matching inside longer numbers such as "_001" or "L1".
