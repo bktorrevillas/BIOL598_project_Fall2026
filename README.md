@@ -10,7 +10,7 @@ Submission to NCBI SRA and Genbank requires careful curation of sample- and libr
 In our veterinary diagnostic lab, we have a diverse team of subject-matter experts including veterinarians, microbiologists, pathologists and technical staff. For all our research efforts in the NGS section, we have only two bioinformaticians. This means that quite often, the data we receive including filenames and file paths contain whitespaces, special characters, missing data, tyopos, and other coding no-no's. To accompany SRApper I've developed a quick Python3 script, **niceNames** to take Influenza A consensus genomes generated from our in-house CLC Genomics Workbench analysis pipeline, clean up the filenames and fasta headers, and export this data into the Genbank metadata table. In order to facilitate high-throughput uploads to NCBI Genbank, each sequence header must be unique and tie logically back to the LIMS accession number. 
 
 <p align="center">
-  <img src="https://github.com/bktorrevillas/BIOL598_project_Fall2026/images/DataFlow_Biol589.drawio.png?raw=true" alt="NCBI submission prep workflow diagram with helper python scripts"/>
+  <img src="images/DataFlow_Biol589.drawio.png?raw=true" alt="NCBI submission prep workflow diagram with helper python scripts"/>
 </p>
 
 ## Setup
